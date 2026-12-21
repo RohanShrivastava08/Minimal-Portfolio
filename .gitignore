@@ -23,3 +23,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Keep environment secrets local; allow only the sample configuration
+.env
+.env.*
+!.env.example
