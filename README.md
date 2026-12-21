@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://minimal-ai-portfolio.vercel.app/">Live demo</a> · <a href="#getting-started">Getting started</a> · <a href="https://github.com/RohanShrivastava08/Minimal-Portfolio/issues">Report an issue</a>
+  <a href="https://minimal-portfolio-ten-chi.vercel.app/">Live demo</a> · <a href="#getting-started">Getting started</a> · <a href="https://github.com/RohanShrivastava08/Minimal-Portfolio/issues">Report an issue</a>
 </p>
 
 ## Overview
@@ -103,4 +103,4 @@ Issues and pull requests with a clear description are welcome. For larger change
 
 ## Author
 
-**Rohan Shrivastava** · [GitHub](https://github.com/RohanShrivastava08) · [Portfolio](https://minimal-ai-portfolio.vercel.app/) · [Peerlist](https://peerlist.io/rohansh08)
+**Rohan Shrivastava** · [GitHub](https://github.com/RohanShrivastava08) · [Portfolio](https://minimal-portfolio-ten-chi.vercel.app/) · [Peerlist](https://peerlist.io/rohansh08)
